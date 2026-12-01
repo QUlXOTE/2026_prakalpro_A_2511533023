@@ -6,7 +6,6 @@ schedule = {
     "Friday": ["Discrete Math"],
 }
 
-# 6a. Hari dengan mata kuliah terbanyak dan jumlahnya
 busiest_day = ""
 max_courses = 0
 
@@ -17,7 +16,6 @@ for day, courses in schedule.items():
 
 print(f"Busiest day: {busiest_day} ({max_courses} courses)")
 
-# 6b. Input nama mata kuliah dan jumlah hari kemunculannya
 course = input("Course name: ")
 count = 0
 
